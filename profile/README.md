@@ -1,19 +1,7 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dodobian/dodobian/main/brand/svg/wordmark-dark.svg">
-    <img src="https://raw.githubusercontent.com/dodobian/dodobian/main/brand/svg/wordmark-light.svg" alt="Dodobian" width="440">
-  </picture>
-</p>
+## Dodobian is now Dodotux
 
-<p align="center"><b>A classic desktop, grown on Debian.</b></p>
+The project and its desktop are called Dodotux now.
 
-GNOME 2 in spirit, mouse first, floating windows, with the calm polish of a modern desktop:
-rounded windows, soft shadows, a little motion. Labwc and Waybar on Debian, with our own packages
-and a small patch stack for Labwc on top. The mascot is the dodo, a bird that lived only on Mauritius.
-
-**Status:** early prototype. Nothing is ready to install yet.
-
-- Source, brand and packages: [dodobian/dodobian](https://github.com/dodobian/dodobian)
-- Licence: GPL-2.0-or-later
-
-<sub>Dodobian is not affiliated with Debian. Debian is a registered trademark owned by Software in the Public Interest, Inc.</sub>
+- Organization: [github.com/dodotux](https://github.com/dodotux)
+- Website: [dodotux.org](https://dodotux.org)
+- Repository: [dodotux/dodotux](https://github.com/dodotux/dodotux); links to `dodobian/dodobian` lead there.
